@@ -63,3 +63,39 @@ footer {
     display: block;
     border-radius: 15px;
 }
+
+.fondo{
+    background-color: #e9ecef;
+}
+
+h1, h2{
+    text-align: center;
+}
+
+.miContenedor{
+    width: 75%;
+    border: 2px solid #000000;
+    border-radius: 10px;
+
+}
+
+.misBotones{
+    width: 100%;
+    
+
+}
+
+.miContenedor2{
+    width: 90%;
+    border: 2px solid #000000;
+    border-radius: 10px;
+    margin-left: auto;
+    margin-right: auto;
+    overflow: auto;
+}
+
+@media screen and (max-width:850px){
+    .miContenedor2{
+        width: 100%;
+    }
+}
