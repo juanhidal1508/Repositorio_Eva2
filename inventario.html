@@ -10,7 +10,7 @@
     <script src="inventario.js"></script>
     <script src="funciones.js"></script>
 </head>
-<body    onload="mostrarinventario()">
+<body  class="bg-light bg-gradient"  onload="mostrarinventario()">
    <header>
     <div>
         
@@ -29,12 +29,12 @@
     </header>
 
 
-   <article>
-        <h1>Gestor de Inventario Automotriz</h1>
-   </article>
+    <div class="container-fluid p-0">
+        <h2 class="bg-dark bg-gradient text-white p-3 text-center shadow m-o">Gestor de Inventario Automotriz</h2>
+    </div>
 
     <div>
-<div class="container miContenedor fondo" >
+<div class="container miContenedor fondo mt-4" >
 
 <div id="mensajes"></div>
 
@@ -177,12 +177,12 @@
 <!-- Botones de funciones -->
 <div class="row mt-3">
     <div class="col-md-4 mb-3">
-        <button class="btn btn-success misBotones" onclick="registrarinventario()">
+        <button class="btn btn-success  misBotones" onclick="registrarinventario()">
             Registrar <i class="bi bi-file-plus"></i>
         </button>
     </div>
     <div class="col-md-4 mb-3">
-        <button class="btn btn-warning misBotones" onclick="modificarinventario()">
+        <button class="btn btn-warning  misBotones" onclick="modificarinventario()">
             Modificar <i class="bi bi-pencil-square"></i>
         </button>
     </div>
@@ -205,7 +205,7 @@
         <div class="row">
             <div class="col-12">
                 <h2>Vehículos</h2>
-                <table class="table   table-hover">
+                <table class="table   table-striped  table-hover  table-bordered  shadow-sm">
                     <thead>
                         <tr class="text-center">
                             <th>Código</th>
